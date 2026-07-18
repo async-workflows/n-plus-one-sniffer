@@ -1,0 +1,59 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "n-plus-one-sniffer"
+version = "0.1.0"
+description = "Catch N+1 query patterns in SQLAlchemy 2.0 code — in tests and at runtime — with actionable eager-loading fixes."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "async-workflows" }]
+keywords = [
+    "sqlalchemy",
+    "n+1",
+    "orm",
+    "performance",
+    "pytest",
+    "database",
+    "selectinload",
+    "joinedload",
+    "eager-loading",
+    "query-profiling",
+]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Framework :: Pytest",
+    "Intended Audience :: Developers",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Programming Language :: Python :: 3.13",
+    "Topic :: Database",
+    "Topic :: Software Development :: Testing",
+    "Topic :: Software Development :: Quality Assurance",
+]
+dependencies = ["sqlalchemy>=2.0"]
+
+[project.optional-dependencies]
+test = [
+    "pytest>=8.0",
+    "aiosqlite>=0.19",
+]
+
+[project.entry-points.pytest11]
+n_plus_one_sniffer = "n_plus_one_sniffer.pytest_plugin"
+
+[project.urls]
+Homepage = "https://github.com/async-workflows/n-plus-one-sniffer"
+Documentation = "https://async-workflows.com"
+Issues = "https://github.com/async-workflows/n-plus-one-sniffer/issues"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/n_plus_one_sniffer"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
