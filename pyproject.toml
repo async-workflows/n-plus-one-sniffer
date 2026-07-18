@@ -49,7 +49,7 @@ n_plus_one_sniffer = "n_plus_one_sniffer.pytest_plugin"
 
 [project.urls]
 Homepage = "https://github.com/async-workflows/n-plus-one-sniffer"
-Documentation = "https://async-workflows.com"
+Documentation = "https://www.async-workflows.com"
 Issues = "https://github.com/async-workflows/n-plus-one-sniffer/issues"
 
 [tool.hatch.build.targets.wheel]

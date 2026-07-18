@@ -26,7 +26,7 @@ __all__ = [
 ]
 
 _GUIDE_URL = (
-    "https://async-workflows.com/advanced-query-patterns-and-bulk-data-operations/"
+    "https://www.async-workflows.com/advanced-query-patterns-and-bulk-data-operations/"
     "complex-joins-and-relationship-loading-strategies/"
     "using-selectinload-vs-joinedload-for-n1-prevention/"
 )
